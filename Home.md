@@ -1,1 +1,1 @@
-Welcome to the AP-app wiki!
+Welcome to the AP-app wiki! Here are some <a href = "https://github.com/Kormaican/AP-app/wiki/Links">links</a>.
