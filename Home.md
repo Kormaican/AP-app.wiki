@@ -5,5 +5,5 @@ Welcome to the AP-app wiki!<br /><hr />
 <a href = "https://github.com/12500165/tutorial">Working example of tutorial app</a><br />
 <a href = "https://www.londonappdeveloper.com/how-to-use-git-hub-with-android-studio/" target = "_head">Github to Android Studio connection tutorial</a><br/>
 
-<a href = "https://code.tutsplus.com/tutorials/android-ui-workshop-build-an-interactive-quiz-app--mobile-14208">Tutorial: Building an Android Quizing app</a>
+<a href = "https://code.tutsplus.com/tutorials/android-ui-workshop-build-an-interactive-quiz-app--mobile-14208">Tutorial: Building an Android Quizing app</a> <-- This link isn't very helpful<br/>
 
